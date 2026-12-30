@@ -1,4 +1,4 @@
-<p align="center"><img src="media/logo.svg" alt="Signal Academy" width="300"></p>
+<p align="center"><img src="media/banner.jpg" alt="Signal Academy" width="880"></p>
 
 <p align="center"><b>Belajar cara kerja radio dengan memakainya.</b><br>Gim cerita gratis untuk Windows. Bisa dimainkan tanpa internet.<br><sub>13+ · Bimbingan orang tua</sub></p>
 

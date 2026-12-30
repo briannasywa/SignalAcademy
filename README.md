@@ -1,4 +1,4 @@
-<p align="center"><img src="media/logo.svg" alt="Signal Academy" width="300"></p>
+<p align="center"><img src="media/banner.jpg" alt="Signal Academy" width="880"></p>
 
 <p align="center"><b>Learn how radio really works, by using it.</b><br>A free story game for Windows. Plays offline.<br><sub>13+ · Parental guidance</sub></p>
 
