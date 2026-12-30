@@ -1,0 +1,30 @@
+name: Something went wrong / Ada masalah
+description: Report a problem in the game or the Signal Lab
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version / Versi
+      description: Shown at the bottom of the title screen
+      placeholder: 0.111.0
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / Apa yang terjadi?
+      description: What you did, what you expected, and what happened instead. Screenshots help.
+    validations: { required: true }
+  - type: input
+    id: pc
+    attributes:
+      label: Computer / Komputer
+      description: Windows version and graphics chip, if you know them
+  - type: input
+    id: radio
+    attributes:
+      label: Radio hardware / Alat radio
+      description: Only for the Signal Lab, e.g. RTL-SDR Blog V4 or PortaPack
+  - type: markdown
+    attributes:
+      value: Issues are public. Please leave out your real name, address, and GPS position. / Isian ini terbuka untuk umum. Jangan menulis nama asli, alamat, atau letak GPS-mu.
