@@ -14,6 +14,7 @@ Setiap malam pukul sebelas, seseorang mengirim Morse di 7,777 MHz. Tidak ada yan
 
 1. Unduh `Signal-Academy-0.111.0-setup.exe` dari [Releases](../../releases/latest), lalu jalankan.
 2. Installernya belum bertanda tangan. Bila Windows menampilkan **"Windows protected your PC"**, pilih **More info → Run anyway**.
+   - Kalau yang memblokir **Smart App Control**, tombol itu tidak ada: Windows 11 [tidak bisa mengecualikan satu aplikasi saja](https://support.microsoft.com/en-us/windows/smart-app-control-overview-285ea03d-fa88-4d56-882e-6698afdb7003). Pakai komputer yang Smart App Control-nya mati. Mematikannya menghilangkan perlindungan itu untuk semua aplikasi, dan harus tetap mati selama gimnya dipakai, jadi pertimbangkan dulu.
 3. Gimnya terbuka dalam bahasa Inggris. Gantinya di **Settings › Language**.
 
 Butuh Windows 10 atau 11 64-bit. RTL-SDR juga butuh driver WinUSB, yang dipasang sekali lewat [Zadig](https://zadig.akeo.ie).

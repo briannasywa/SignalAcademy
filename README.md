@@ -19,6 +19,7 @@ Every night at eleven, someone sends Morse code on 7.777 MHz. Nobody on Gema Isl
 
 1. Download `Signal-Academy-0.111.0-setup.exe` from [Releases](../../releases/latest) and run it.
 2. The installer isn't signed yet. If Windows shows **"Windows protected your PC"**, choose **More info → Run anyway**.
+   - If **Smart App Control** blocks it, there is no such button: Windows 11 [can't make an exception for a single app](https://support.microsoft.com/en-us/windows/smart-app-control-overview-285ea03d-fa88-4d56-882e-6698afdb7003). Use a PC where Smart App Control is off. Turning it off removes that protection for every app, and it has to stay off while you play, so decide that for yourself.
 
 Needs Windows 10 or 11, 64-bit. An RTL-SDR also needs the WinUSB driver, installed once with [Zadig](https://zadig.akeo.ie).
 
