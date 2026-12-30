@@ -1,3 +1,0 @@
-f2567f13d0bffea2f9caf9e6791f90191e13d9cc51c2cdf2b97246175c4af9af  Signal-Academy-0.111.0-setup.exe
-022c08937694a89df79e6d02bd1af31a5ce391afe1ea3338b52e19ed8e0271f0  Signal_Academy_Teaser_1080p.mp4
-afd8c8f7947bebab0e06b37be382533bd74d986e19e3572bcaf22abe1191fbe4  Signal_Academy_Teaser_1080p_ID.mp4

@@ -20,7 +20,7 @@ Signal Academy is free to use, but it is not open source.
 
 **No warranty.** The game is provided "as is", without warranty of any kind. As far as the law allows, the maker is not liable for damage that comes from using it or not being able to use it.
 
-Third-party components keep their own licences, listed in [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt). If those licences give you more rights to a component, those rights apply.
+Third-party components keep their own licences, listed inside the game under *Settings › About this game*. If those licences give you more rights to a component, those rights apply.
 
 ---
 
@@ -38,4 +38,4 @@ Signal Academy gratis dipakai, tetapi bukan perangkat lunak sumber terbuka.
 
 **Tanpa jaminan.** Gim ini diberikan apa adanya. Sejauh diizinkan hukum, pembuatnya tidak menanggung kerugian yang timbul dari pemakaiannya.
 
-Komponen pihak ketiga tetap memakai lisensinya masing-masing. Bila kedua bahasa berbeda arti, teks Indonesia yang berlaku.
+Komponen pihak ketiga tetap memakai lisensinya masing-masing, yang tercantum di dalam gim di *Pengaturan › Tentang game ini*. Bila kedua bahasa berbeda arti, teks Indonesia yang berlaku.
